@@ -1,0 +1,21 @@
+{
+  "name": "html-to-flutter",
+  "version": "1.0.0",
+  "description": "HTML tasarımını Flutter koduna çeviren Node.js projesi",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "convert": "node src/converter.js"
+  },
+  "keywords": [
+    "html",
+    "flutter",
+    "converter"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "fs-extra": "^11.1.1"
+  }
+}
